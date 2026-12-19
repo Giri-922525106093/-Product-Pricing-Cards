@@ -1,0 +1,304 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #18243a;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    color: #123b78;
+    font-size: 27px;
+}
+
+.logo span {
+    color: #2878e5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2878e5;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+.tagline {
+    color: #2878e5;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #718096;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Billing Toggle */
+
+.billing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.discount {
+    background: #d9f8e7;
+    color: #159653;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.switch {
+    position: relative;
+    width: 52px;
+    height: 27px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #2878e5;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 19px;
+    width: 19px;
+    left: 4px;
+    bottom: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(25px);
+}
+
+/* Pricing Cards */
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 30px 5% 70px;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    position: relative;
+    background: white;
+    width: 310px;
+    padding: 35px 28px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pricing-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 18px 35px rgba(40,120,229,0.18);
+}
+
+.pricing-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #8490a2;
+    font-size: 14px;
+}
+
+.price {
+    display: flex;
+    align-items: baseline;
+    margin: 28px 0;
+}
+
+.currency {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.amount {
+    font-size: 40px;
+    font-weight: bold;
+    color: #123b78;
+}
+
+.period {
+    color: #8993a3;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+/* Buttons */
+
+.plan-btn {
+    width: 100%;
+    padding: 14px;
+    background: white;
+    border: 2px solid #2878e5;
+    color: #2878e5;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: #2878e5;
+    color: white;
+}
+
+.primary {
+    background: #2878e5;
+    color: white;
+}
+
+.primary:hover {
+    background: #1554a7;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e9edf3;
+    margin: 28px 0;
+}
+
+.pricing-card h3 {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 15px 0;
+    color: #596579;
+    font-size: 14px;
+}
+
+/* Popular Ribbon */
+
+.ribbon {
+    position: absolute;
+    top: 18px;
+    right: -34px;
+    background: #2878e5;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 8px 35px;
+    transform: rotate(40deg);
+}
+
+.best {
+    background: #16a36b;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: white;
+    color: #788397;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    nav a {
+        margin-left: 5px;
+        font-size: 11px;
+    }
+
+    .billing {
+        gap: 7px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+}
